@@ -38,7 +38,7 @@ export function App() {
           <Link to="/comment" aria-current={pathname === "/comment" ? "page" : undefined}>
             {t("Comment ça marche", "How it works")}
           </Link>
-          <a href="https://github.com/Khadimrass/tanal">{t("Le code", "Code")}</a>
+          <a href="https://github.com/Khadimrass/tanal-">{t("Le code", "Code")}</a>
         </nav>
         <div className="langues" role="group" aria-label={t("Langue", "Language")}>
           {LANGUES.map(([l, nom]) => (
