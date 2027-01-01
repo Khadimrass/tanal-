@@ -1,0 +1,63 @@
+{
+  "commandes": 48,
+  "justes": 48,
+  "lettresJustes": 7,
+  "doutes": 7,
+  "voix": 457,
+  "fausses": 2,
+  "exemples": [
+    {
+      "dit": "ñetti maafe",
+      "seul": "ñeti maa a fair",
+      "morceaux": [
+        {
+          "sorte": "nombre",
+          "valeur": 3,
+          "texte": "ñetti"
+        },
+        {
+          "sorte": "plat",
+          "valeur": "maafe",
+          "texte": "maafe"
+        }
+      ]
+    },
+    {
+      "dit": "benn domoda bu bari kaani",
+      "seul": "benn doomu daw bu bari kaa ni",
+      "morceaux": [
+        {
+          "sorte": "nombre",
+          "valeur": 1,
+          "texte": "benn"
+        },
+        {
+          "sorte": "plat",
+          "valeur": "domoda",
+          "texte": "domoda"
+        },
+        {
+          "sorte": "precision",
+          "valeur": "+kaani",
+          "texte": "bu bari kaani"
+        }
+      ]
+    },
+    {
+      "dit": "bëgg naa ceebu jën",
+      "seul": "bëgg naa cee bu jan",
+      "morceaux": [
+        {
+          "sorte": "autour",
+          "valeur": null,
+          "texte": "bëgg naa"
+        },
+        {
+          "sorte": "plat",
+          "valeur": "ceebu",
+          "texte": "ceebu jen"
+        }
+      ]
+    }
+  ]
+}
