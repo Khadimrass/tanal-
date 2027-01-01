@@ -54,7 +54,7 @@ def main() -> None:
             assert ailleurs == "bloqué", "la page peut envoyer des données ailleurs"
             page.locator(".parler").click()
             page.wait_for_selector(".ligne:not(.direct)", timeout=90_000)
-            lu = page.locator(".lu").inner_text().strip()
+            lu = page.locator(".ticket [role=status]").inner_text().strip()
             assert lu == attendu, f"{nom} : « {lu} » au lieu de « {attendu} »"
             assert not erreurs, erreurs
             print(nom, "/", lu)
